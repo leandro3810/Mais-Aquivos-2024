@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f3ed">
+  <title>Beat Lab — Drum Machine</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23344f40'/%3E%3Cpath d='M7 7h8v8H7zm10 0h8v8h-8zM7 17h8v8H7zm10 0h8v8h-8z' fill='%23d4e5ac'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <a class="brand" href="#" aria-label="Beat Lab home">
+        <span class="brand-mark"><span></span><span></span><span></span><span></span></span>
+        <span>beat<span class="brand-light">lab</span><small>DRUM MACHINE</small></span>
+      </a>
+      <div class="side-content">
+        <div class="side-label">YOUR STUDIO</div>
+        <div class="side-active"><span class="side-icon">▦</span> Beat maker <span class="side-arrow">↗</span></div>
+        <div class="side-divider"></div>
+        <div class="side-note">
+          <div class="side-note-icon">✳</div>
+          <p>Find your<br><strong>rhythm.</strong></p>
+          <span>A little space to make<br>something that moves.</span>
+        </div>
+      </div>
+      <div class="side-footer"><span class="status-dot"></span> READY TO CREATE <span>01</span></div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div><span class="breadcrumb">STUDIO</span><span class="breadcrumb-slash">/</span><span class="breadcrumb-current">BEAT MAKER</span></div>
+        <div class="top-right"><span class="status-dot"></span> SOUND ON <span class="top-badge">BL<span>.</span></span></div>
+      </header>
+
+      <div class="content">
+        <section class="intro">
+          <div>
+            <div class="eyebrow"><span></span> YOUR PERSONAL RHYTHM SECTION</div>
+            <h1>Make a little <em>noise.</em></h1>
+            <p>Lay down a beat, find your groove, and make it yours.</p>
+          </div>
+          <div class="intro-stamp"><span>MADE FOR</span><strong>PLAY<span>✳</span></strong><small>NO RULES, JUST RHYTHM</small></div>
+        </section>
+
+        <section class="machine" aria-label="Drum sequencer">
+          <div class="machine-header">
+            <div class="machine-title"><div class="machine-icon">▥</div><div><h2>The beat maker</h2><p>16 steps. Endless possibilities.</p></div></div>
+            <div class="machine-tag"><span></span> LIVE SESSION</div>
+          </div>
+
+          <div class="controls">
+            <div class="transport">
+              <button id="play" class="play-button" type="button" aria-label="Play sequence"><span class="play-symbol">▶</span><span class="play-text">Play beat</span></button>
+              <button id="stop" class="stop-button" type="button" aria-label="Stop sequence"><span></span></button>
+            </div>
+            <div class="control-divider"></div>
+            <div class="tempo-control">
+              <label for="tempo">TEMPO <span>BPM</span></label>
+              <div class="tempo-input"><button id="tempo-down" type="button" aria-label="Decrease tempo">−</button><input id="tempo" type="number" min="60" max="180" value="120" aria-label="Tempo in beats per minute"><button id="tempo-up" type="button" aria-label="Increase tempo">+</button></div>
+            </div>
+            <div class="control-divider"></div>
+            <div class="volume-control">
+              <label for="volume">MASTER VOLUME</label>
+              <div class="volume-row"><span aria-hidden="true">◖</span><input id="volume" type="range" min="0" max="100" value="75" aria-label="Master volume"><span aria-hidden="true">◖))</span></div>
+            </div>
+            <div class="control-actions">
+              <button id="clear" class="text-button" type="button"><span>↺</span> Clear</button>
+              <button id="preset" class="preset-button" type="button"><span>✳</span> Load groove</button>
+            </div>
+          </div>
+
+          <div class="sequencer-wrap">
+            <div class="sequencer">
+              <div class="grid-heading"><div class="sound-heading">SOUND <span>CLICK TO PREVIEW</span></div><div class="step-numbers" id="step-numbers" aria-hidden="true"></div></div>
+              <div id="tracks"></div>
+              <div class="grid-footer"><span><span class="footer-dot"></span> CLICK A STEP TO MAKE IT BEAT</span><span>16 STEPS &nbsp; / &nbsp; 4 BEATS</span></div>
+            </div>
+          </div>
+          <div class="machine-bottom"><span><span class="tip-icon">✳</span> <strong>TIP</strong> &nbsp; Click the sound names to preview each drum.</span><span>BUILT FOR THE BEAT <span class="heart">♥</span></span></div>
+        </section>
+
+        <div class="below"><span>CREATE SOMETHING GOOD TODAY <span>✳</span></span><span>BEAT LAB &nbsp; / &nbsp; VOL. 01</span></div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
