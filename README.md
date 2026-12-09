@@ -6,6 +6,10 @@
 
 Este repositório reúne arquivos de snapshot, transformações XSLT e um agente Python de automação para validar o projeto.
 
+## Beat Lab
+
+Abra `index.html` em um navegador moderno para usar a bateria eletrônica. Clique nas etapas para criar um ritmo e nos nomes dos instrumentos para ouvi-los; as teclas A, S, D, F, G, H, J e K também reproduzem os sons. Ajuste o tempo e o volume, limpe a sequência ou restaure o ritmo inicial com **Load groove**. Os sons são gerados no navegador, sem downloads de áudio.
+
 ## Estrutura principal
 
 ```
